@@ -1,4 +1,3 @@
-This will be my blog for the upcoming passion project.
 # First pitch
 ## Preparation
 ### Reading D&AD briefings
