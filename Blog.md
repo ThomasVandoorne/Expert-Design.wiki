@@ -9,3 +9,16 @@ I did this by watching an interesting series on Youtube: "Brazil: The Country of
 This episode focussed on the creativity of the Brazilian people on the pitch, which has declined over the last years due it becoming too mechanised. They talk about how football is 1% tactics, but 99% improvisation. Being creative while footballing is why people link it with magic. 
 
 We get an inside on how it all starts on the dirt pitches on the streets, this is also where legends like Pele and Garrincha started off. The street mentality is beautiful, Brazilian people have football in their blood and will even use balls made out of socks and tennis balls just so they can play the beautiful game. When you start off playing on dirt pitches, you transition to grass pitches with ease. It's not just playing on dirt, it's falling over, eating dust... which makes it different from the normal pitch.
+
+### Episode 2: Family
+Here we get introduced to a few families and their love for the game. As I already said, football runs through their blood. This is because football brings the families together, the passion for the game and their favourite club gets passed through generations. 
+
+The events really bring people closer together: "football, barbecues and beer, a perfect combination". It's much more than a game, it's enjoying it together. It also brings together people, that would never normally meet.
+
+### Episode 3: Samba
+"It's hard to imagine our relationship without football" is a quote from the video and this becomes apparent when you look into everything Samba stands for. They described it like dribbling a ball, you have an empty space and it's about what you do between the 2 points that create that space. The swinging of a samba dancer is just like the dribbling of your favourite football star. I learned about how the genre was discriminated by the elite, how it outgrow it and how it's currently taking a step back again.
+
+### Episode 4: Beach
+For Brazilians football is an outdoor activity: if it's not on the streets, it's on the beach. The beach is a place where people meet each other, where friendships start. A woman in the video told a story about how she was feeling stressed out, went to the beach to take a walk and met people at a footvolley school. She fell in love with the sport and plays it every morning nowadays. Sports like footvolley and altinha give a different approach to football. For some people the love of those subgenres is a reason to decline big money moves to football clubs, because they love it with such a passion.
+
+We also learn about how beach football is a reaction to the football world becoming more and more about the money. The Brazilians love the sport, it's a passion and they don't want to lose that.
