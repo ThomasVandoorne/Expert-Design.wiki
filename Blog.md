@@ -28,7 +28,7 @@ I did this by watching an interesting series on Youtube: "Brazil: The Country of
 ![image](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/7f26d04f-f636-459f-94a6-faa8221c539f)
 This episode focussed on the creativity of the Brazilian people on the pitch, which has declined over the last years due it becoming too mechanised. They talk about how football is 1% tactics, but 99% improvisation. Being creative while footballing is why people link it with magic. 
 
-We get an inside on how it all starts on the dirt pitches on the streets, this is also where legends like Pele and Garrincha started off. The street mentality is beautiful, Brazilian people have football in their blood and will even use balls made out of socks and tennis balls just so they can play the beautiful game. When you start off playing on dirt pitches, you transition to grass pitches with ease. It's not just playing on dirt, it's falling over, eating dust... which makes it different from the normal pitch.
+We get an insight on how it all starts on the dirt pitches on the streets, this is also where legends like Pele and Garrincha started off. The street mentality is beautiful, Brazilian people have football in their blood and will even use balls made out of socks and tennis balls just so they can play the beautiful game. When you start off playing on dirt pitches, you transition to grass pitches with ease. It's not just playing on dirt, it's falling over, eating dust... which makes it different from the normal pitch.
 
 ### Episode 2: Family
 ![image](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/4564ebac-f17f-41c5-bd7b-9acecf1d3588)
