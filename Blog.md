@@ -47,3 +47,14 @@ The events really bring people closer together: "football, barbecues and beer, a
 For Brazilians football is an outdoor activity: if it's not on the streets, it's on the beach. The beach is a place where people meet each other, where friendships start. A woman in the video told a story about how she was feeling stressed out, went to the beach to take a walk and met people at a footvolley school. She fell in love with the sport and plays it every morning nowadays. Sports like footvolley and altinha give a different approach to football. For some people the love of those subgenres is a reason to decline big money moves to football clubs, because they love it with such a passion.
 
 We also learn about how beach football is a reaction to the football world becoming more and more about the money. The Brazilians love the sport, it's a passion and they don't want to lose that.
+
+## Further brainstorm on concept
+
+### Overview info
+With the new insides I had I made a overview of elements linked to Brazilian football culture. It's a first version, I can iterate on it, whenever I want.
+<img width="715" alt="Screenshot 2024-01-09 at 16 46 19" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/4af30710-cb51-458e-803a-70c67847e2d0">
+
+
+
+
+
