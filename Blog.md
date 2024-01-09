@@ -8,10 +8,15 @@ I thought it would be very interesting to delve deeper inside the football cultu
 
 ![Slide 2](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/075e56c8-1286-4466-92c7-2d6b5f039b78)
 
-
 ### Tap into the culture
 So I had my briefing and a general approach, now it was time to delve deep into Brazilian culture.
-I made a moodboard where I looked at all the 
+I made a moodboard which contained some Brazilian places, things, art and more iconic features from their country.
+![Slide 3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e8367b84-f4cf-406b-b366-29b55fa3295c)
+
+With that in mind I started thinking about a possible campaign and I ended up with a scene that would take in the Brazilian favela's where you could see how someone left their laptop open in their room, while going trough the window you could see how a washline was being used as a goal. The scene shows us that you can play the beautiful game everywhere and how you can really improvise for example how a goal could look like. The clothing would be dirty to enhance the overall message.
+
+![Slide 4](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/0471ec06-c6a9-47f1-9b5c-16965894b205)
+![Slide 5](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/201ceff5-45b5-437e-979e-e0debad43ef8)
 
 
 ## Januari 9th
