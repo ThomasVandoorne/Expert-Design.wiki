@@ -8,6 +8,12 @@ I thought it would be very interesting to delve deeper inside the football cultu
 
 ![Slide 2](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/075e56c8-1286-4466-92c7-2d6b5f039b78)
 
+
+### Tap into the culture
+So I had my briefing and a general approach, now it was time to delve deep into Brazilian culture.
+I made a moodboard where I looked at all the 
+
+
 ## Januari 9th
 Today I started off with taking a deep dive inside the Brazilian football culture. 
 I did this by watching an interesting series on Youtube: "Brazil: The Country of Football" by the channel Goal.
