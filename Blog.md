@@ -1,5 +1,8 @@
 This will be my blog for the upcoming passion project.
 
+## Preparation
+### Reading D&AD briefings
+Some of my favourite briefs I read were Universal Music UK, GiffGaff and 21 grams. Only one really stuck out to me and that was "Dirt is Good". I love sports and it's an interesting idea to target 
 
 ## Januari 9th
 Today I started off with taking a deep dive inside the Brazilian football culture. 
