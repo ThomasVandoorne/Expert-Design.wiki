@@ -52,6 +52,7 @@ We also learn about how beach football is a reaction to the football world becom
 
 ### Overview info
 With the new insides I had I made a overview of elements linked to Brazilian football culture. It's a first version, I can iterate on it, whenever I want.
+
 <img width="715" alt="Screenshot 2024-01-09 at 16 46 19" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/4af30710-cb51-458e-803a-70c67847e2d0">
 
 
