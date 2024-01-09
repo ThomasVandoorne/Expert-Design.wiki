@@ -19,6 +19,8 @@ Here we get introduced to a few families and their love for the game. As I alrea
 The events really bring people closer together: "football, barbecues and beer, a perfect combination". It's much more than a game, it's enjoying it together. It also brings together people, that would never normally meet.
 
 ### Episode 3: Samba
+![image](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/03189ef9-732e-4d4f-995c-e62b3251dc99)
+
 "It's hard to imagine our relationship without football" is a quote from the video and this becomes apparent when you look into everything Samba stands for. They described it like dribbling a ball, you have an empty space and it's about what you do between the 2 points that create that space. The swinging of a samba dancer is just like the dribbling of your favourite football star. I learned about how the genre was discriminated by the elite, how it outgrow it and how it's currently taking a step back again.
 
 ### Episode 4: Beach
