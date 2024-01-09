@@ -1,5 +1,5 @@
 This will be my blog for the upcoming passion project.
-
+# First pitch
 ## Preparation
 ### Reading D&AD briefings
 Some of my favourite briefs I read were Universal Music UK, GiffGaff and 21 grams. Only one really stuck out to me and that was "Dirt is Good". I love sports and it's an interesting idea to target adults without children from specific territories. I immediately thought about the chat I had with one of our coaches from Volkswagen during our BAP. He was from Brazil and we talked about his passion for football, which he had from a young age. To this day, he still plays the game every week and knows everything about his favourite teams.
@@ -19,7 +19,8 @@ With that in mind I started thinking about a possible campaign and I ended up wi
 ![Slide 5](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/201ceff5-45b5-437e-979e-e0debad43ef8)
 
 
-## Januari 9th
+# Januari 9th
+## Brazil: The Country of Football
 Today I started off with taking a deep dive inside the Brazilian football culture. 
 I did this by watching an interesting series on Youtube: "Brazil: The Country of Football" by the channel Goal.
 
