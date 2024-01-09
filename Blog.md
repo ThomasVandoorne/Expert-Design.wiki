@@ -6,6 +6,7 @@ Some of my favourite briefs I read were Universal Music UK, GiffGaff and 21 gram
 
 I thought it would be very interesting to delve deeper inside the football culture in Brazil and it would be a perfect match for the briefing.  
 
+![Slide 2](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/075e56c8-1286-4466-92c7-2d6b5f039b78)
 
 ## Januari 9th
 Today I started off with taking a deep dive inside the Brazilian football culture. 
