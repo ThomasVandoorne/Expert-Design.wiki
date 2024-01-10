@@ -41,3 +41,19 @@ Rough shape of comp in Blender
 
 ## Sunday - 14 Januari
 Finalise rough shape of comp in Blender
+
+
+# Week 2
+Start modelling
+
+Make assets for posters, pictures...
+
+# Week 3 
+Continue modelling
+
+Start animating
+
+# Week 4
+Finish project
+
+Presentation
