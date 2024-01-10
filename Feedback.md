@@ -4,7 +4,7 @@ For my first feedback moment I got a few interesting insights:
 - Try to link it more to the target audience, how can I speak directly to those adults without children?
 - Favela's could have a bad reputation, is this something the client wants to be connected to?
 
-# Feedback 10 Januari
+# Coaching moment 10 Januari
 I presented my current idea:
 - Hard to evoke emotion when you only use objects
 - "Keeping it up" - quote is already from someone else
