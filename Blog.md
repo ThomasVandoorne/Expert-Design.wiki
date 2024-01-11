@@ -59,4 +59,33 @@ With the new insides I had I made a overview of elements linked to Brazilian foo
 source: https://www.trafalgar.com/real-word/football-brazilian-culture/
 https://www.celebritycruises.com/blog/what-is-brazil-known-for
 
+# Januari 10th
 
+## Coaching moment
+see feedback
+
+## Watching documentary
+### Altinha, a documentary about keeping it up
+
+I decided I could go deeper into the subgenres of football to make it more unique, Althinha is a great example of this. I looked at a documentary where they tell us how the game impacts their lives. 
+
+"When there is sun, there are people at the beach, when there are people at the beach, people will be playing Altinha"
+
+When the ball falls down, the vibe is down
+
+"Life is full of questions and answers that you have to delver very quickly. You don't have the answer? Ehh, the ball falls down.
+
+"We play everywhere at any time"
+
+Creating something new, in altinha is nice to create new moves, try new things, that what makes it exciting.
+
+# Januari 11th
+
+## Finalizing concept
+I looked into the feedback of my coaching moment and tried to integrate it into the story.
+![IMG_E625D2D2A8EE-1](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/122df9eb-2481-4bd8-a120-ddc54015eb22)
+
+## Animatic
+To look if the story would work, I made a animatic on my iPad.
+
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3b4ec1c2-a698-48ec-b27d-a15ee0244f19
