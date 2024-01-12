@@ -7,7 +7,7 @@ I thought it would be very interesting to delve deeper inside the football cultu
 
 ![Slide 2](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/075e56c8-1286-4466-92c7-2d6b5f039b78)
 
-### Tap into the culture
+### Tap into the culture OLR02-I-1
 So I had my briefing and a general approach, now it was time to delve deep into Brazilian culture.
 I made a moodboard which contained some Brazilian places, things, art and more iconic features from their country.
 ![Slide 3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e8367b84-f4cf-406b-b366-29b55fa3295c)
@@ -19,7 +19,7 @@ With that in mind I started thinking about a possible campaign and I ended up wi
 
 
 # Januari 9th
-## Brazil: The Country of Football
+## Brazil: The Country of Football OLR02-I-1
 Today I started off with taking a deep dive inside the Brazilian football culture. 
 I did this by watching an interesting series on Youtube: "Brazil: The Country of Football" by the channel Goal.
 
@@ -64,7 +64,7 @@ https://www.celebritycruises.com/blog/what-is-brazil-known-for
 ## Coaching moment
 see feedback
 
-## Watching documentary
+## Watching documentary OLR02-I-1
 ### Altinha, a documentary about keeping it up
 
 I decided I could go deeper into the subgenres of football to make it more unique, Althinha is a great example of this. I looked at a documentary where they tell us how the game impacts their lives. 
@@ -92,7 +92,7 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3b4ec1c2-a698-
 
 # Januari 12th
 
-## Looking for innovation: new programs, interactions...
+## Looking for innovation: new programs, interactions... OLR03-I-1
 
 ### Spine OLR04-I-1
 
