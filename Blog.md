@@ -109,11 +109,13 @@ I collected inspiration I found on Pinterest over the last few days, today I mix
 
 In my project I decided to combine 2D animation with 3D animation, in order for this to work I need a similar style for both. I decided to go with a gritty street style to compliment their street football culture. To stylise the 2D aspect and highlighting the dirt aspect of the campaign, I decided to with those yellow/white scribbles (which could also be implemented into elements of the 3D.
 
+## 2D animation OLR03-I-2
+
 Here is a example on how the 2D could look, this was made in Photoshop. For animations for this, I"ll use After Effects.
 ![Beach football - 3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f95e4009-9b07-4285-b705-dbe4f53d25b5)
 
 
-# 3D render
+## 3D render OLR03-I-2
 
 I made a quick low-fid comp of how the room could look.
 
