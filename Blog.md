@@ -89,3 +89,10 @@ I looked into the feedback of my coaching moment and tried to integrate it into 
 To look if the story would work, I made a animatic on my iPad.
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3b4ec1c2-a698-48ec-b27d-a15ee0244f19
+
+# Januari 12th
+
+## Looking for innovation: new programs, interactions...
+
+### Spine
+I wanted to look if it was possible to make an interactive room that started from my 3D blender render. A solution that I found was Spine. I looked a bit into the software and experimented.
