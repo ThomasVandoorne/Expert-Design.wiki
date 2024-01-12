@@ -1,6 +1,6 @@
 Here you will find all the iterations of my passion project.
 
-# Iterations on storyboard OLR05-I-1
+# Iterations on storyboard OLR05-I-1, OLR10-I-1
 
 ![image](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/1aa29d01-6ab4-440b-8df5-ed6696203c44)
 
@@ -10,7 +10,7 @@ Here you will find all the iterations of my passion project.
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/af73dc7c-af07-47c6-8f1e-30f1d58bd848
 
-# Iterations on Calender OLR05-I-1
+# Iterations on Calender OLR05-I-1, OLR10-I-1
 
 ![Beach football](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/217348c6-99a6-4478-aea7-8d3588a84f3b)
 
