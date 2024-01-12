@@ -1,6 +1,6 @@
 Here you will find all the iterations of my passion project.
 
-## Iterations on storyboard
+# Iterations on storyboard
 
 ![image](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/1aa29d01-6ab4-440b-8df5-ed6696203c44)
 
