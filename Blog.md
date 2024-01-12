@@ -95,4 +95,9 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3b4ec1c2-a698-
 ## Looking for innovation: new programs, interactions...
 
 ### Spine
+
 I wanted to look if it was possible to make an interactive room that started from my 3D blender render. A solution that I found was Spine. I looked a bit into the software and experimented.
+
+![Screenshot 2024-01-12 at 10 50 30](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/bc959490-0b49-4cfc-8b75-927275f74da9)
+
+I experienced problems with importing 3D files from blender.
