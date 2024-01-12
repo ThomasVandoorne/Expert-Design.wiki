@@ -100,4 +100,23 @@ I wanted to look if it was possible to make an interactive room that started fro
 
 ![Screenshot 2024-01-12 at 10 50 30](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/bc959490-0b49-4cfc-8b75-927275f74da9)
 
-I experienced problems with importing 3D files from blender.
+I experienced problems with importing 3D files from blender. Information on here is on the internet, but it's a pretty long process. I can fix this, if I decide go further with this.
+
+## Styleboard
+
+I collected inspiration I found on Pinterest over the last few days, today I mixed them together to create a Styleboard:
+![Styleboard](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/12101e92-1c0f-419c-a720-206310a894bd)
+
+In my project I decided to combine 2D animation with 3D animation, in order for this to work I need a similar style for both. I decided to go with a gritty street style to compliment their street football culture. To stylise the 2D aspect and highlighting the dirt aspect of the campaign, I decided to with those yellow/white scribbles (which could also be implemented into elements of the 3D.
+
+Here is a example on how the 2D could look, this was made in Photoshop. For animations for this, I"ll use After Effects.
+![Beach football - 3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f95e4009-9b07-4285-b705-dbe4f53d25b5)
+
+
+# 3D render
+
+I made a quick low-fid comp of how the room could look.
+
+![Screenshot 2024-01-12 at 16 31 37](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/b84a6db3-94af-49e2-b8ea-487f8ed626ee)
+
+
