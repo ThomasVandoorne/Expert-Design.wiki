@@ -142,5 +142,9 @@ I decided to look into how the animatic would look like with the right timing an
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/54529b71-e547-42ef-8489-a521cb3eed31
 
+## Working out one 2D scene
 
+Working out one of the scenes gave me an insight into the pacing / styling of the video.
+
+The animation could use a smoother animation, which is something I"ll look into further into the future.
 
