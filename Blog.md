@@ -155,3 +155,6 @@ After finishing my sketch for everything which should be in that room, I looked 
 <img width="686" alt="Screenshot 2024-01-14 at 20 37 43" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3575a786-3f55-407f-9292-4a8ab706142b">
 
 ## First 3D experiments (washing machine)
+<img width="264" alt="Screenshot 2024-01-14 at 22 01 49" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/891384ba-0d1c-4cbb-91d0-b285f7aa9934">
+
+
