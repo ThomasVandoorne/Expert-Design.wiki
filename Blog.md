@@ -121,4 +121,10 @@ I made a quick low-fid comp of how the room could look.
 
 ![Screenshot 2024-01-12 at 16 31 37](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/b84a6db3-94af-49e2-b8ea-487f8ed626ee)
 
+# Januari 13th
 
+Today I didn't have that much time to work on my passion project, I decided to work on some small things that could use more detail.
+
+## Sketch
+
+For the sketch of the laundry room I thought about how I could elevate it more to give it the look I was looking for.
