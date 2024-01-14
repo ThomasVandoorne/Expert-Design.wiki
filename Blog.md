@@ -148,4 +148,8 @@ Working out one of the scenes gave me an insight into the pacing / styling of th
 
 The animation could use a smoother animation, which is something I"ll look into further into the future.
 
+
+## Reference images for laundry room
+
+After finishing my sketch for everything which should be in that room, I looked at reference for those items inside. Things that were important for this are the feasibility of the shapes and a tonally consistent theme (not mixing very expensive and old damaged items for example).
 <img width="686" alt="Screenshot 2024-01-14 at 20 37 43" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3575a786-3f55-407f-9292-4a8ab706142b">
