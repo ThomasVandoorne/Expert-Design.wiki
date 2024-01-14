@@ -41,14 +41,33 @@ Rough shape of comp in Blender
 
 ### Sunday - 14 Januari
 Get reference images for laundry room
+
 finish up the anamatic with sound, voice over, right timing...
+
 Finalise rough shape of comp in Blender
 
 
 # Week 2
+
+### Monday - 15 Januari
+Ask for coaching moment
+
 Start modelling
 
 Make assets for posters, pictures...
+### Tuesday - 16 Januari
+
+### Wednesday - 17 Januari
+
+### Thursday - 18 Januari
+
+### Friday - 19 Januari
+
+### Saturday - 20 Januari
+
+### Sunday - 21 Januari
+
+
 
 # Week 3 
 Continue modelling
