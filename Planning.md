@@ -40,6 +40,8 @@ Rough shape of comp in Blender
 
 
 ### Sunday - 14 Januari
+Get reference images for laundry room
+finish up the anamatic with sound, voice over, right timing...
 Finalise rough shape of comp in Blender
 
 
