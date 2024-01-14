@@ -128,3 +128,19 @@ Today I didn't have that much time to work on my passion project, I decided to w
 ## Sketch
 
 For the sketch of the laundry room I thought about how I could elevate it more to give it the look I was looking for.
+
+# January 14th
+
+## Updating the planning
+
+Today I started off by updating my planning, looking at what already has been done and what's next. 
+
+## Adding sound to animatic
+
+I decided to look into how the animatic would look like with the right timing and sound. I voiced the voice-lines myself, which I will later change for AI generated ones.
+
+
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/54529b71-e547-42ef-8489-a521cb3eed31
+
+
+
