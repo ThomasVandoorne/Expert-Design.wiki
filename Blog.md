@@ -170,3 +170,8 @@ I made the following items:
 
 ![Screenshot 2024-01-15 at 13 59 44](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/b953dbb2-f21e-45d6-b91e-db52deeb1ec6)
 
+I added some small detail like the sink pipes, the calender...
+<img width="699" alt="Screenshot 2024-01-15 at 17 28 21" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/c4371957-2eae-45b0-82de-5bf8b6012443">
+
+
+
