@@ -157,4 +157,16 @@ After finishing my sketch for everything which should be in that room, I looked 
 ## First 3D experiments (washing machine)
 <img width="264" alt="Screenshot 2024-01-14 at 22 01 49" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/891384ba-0d1c-4cbb-91d0-b285f7aa9934">
 
+# Januari 15th
+
+## Working on 3D models
+
+Today I started off with working further on my 3D elements,
+I made the following items:
+- an iron tool
+- faucet and sink
+- shelf
+- laundry basket
+
+![Screenshot 2024-01-15 at 13 59 44](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/b953dbb2-f21e-45d6-b91e-db52deeb1ec6)
 
