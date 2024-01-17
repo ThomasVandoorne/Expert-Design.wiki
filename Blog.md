@@ -203,3 +203,11 @@ https://www.bbc.com/worklife/article/20230208-the-adults-celebrating-child-free-
 
 https://www.psychologytoday.com/intl/blog/living-single/202001/21-truths-about-people-who-dont-have-children
 
+
+Possible outcome:
+- As Brazilians, football runs through everyones blood
+- It's important to keep that flowing
+- Sometimes we get overwhelmed by how fast life can go, we are ambitious and that's a good thing
+- But like a good dribbler we should find the space between our obstacles
+- We will achieve our goals, but we can't forget those on the pitch.
+- With OMO we make sure you can enjoy your passion whenever you have time.
