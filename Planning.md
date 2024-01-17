@@ -39,23 +39,25 @@ Design experiments
 Rough shape of comp in Blender
 
 
-### Sunday - 14 Januari 
+### Sunday - 14 Januari ✅
 Get reference images for laundry room
 
-finish up the anamatic with sound, voice over, right timing...
+Finish up the anamatic with sound, voice over, right timing...
 
 Finalise rough shape of comp in Blender
 
 
 # Week 2
 
-### Monday - 15 Januari
+### Monday - 15 Januari ✅
+
 Ask for coaching moment
+
+Work 
 
 Start modelling
 
-Make assets for posters, pictures...
-### Tuesday - 16 Januari
+### Tuesday - 16 Januari ✅
 
 Work on the outside of the 3D world: look at the cage for the footballers, new house (outlines, some details, roof)
 
@@ -108,6 +110,11 @@ Texture and lightning on blender
 Update blog thorough
 
 Ask for feedback to different students, others => process the feedback and think about how to implement it.
+
+<img width="783" alt="Screenshot 2024-01-17 at 14 54 04" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/93d67058-3484-40c2-9aaf-cdf250836ab7">
+<img width="785" alt="Screenshot 2024-01-17 at 14 54 16" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/46e33c4a-da89-46a2-b851-4411bb8d0353">
+
+
 
 # Week 3 
 Continue modelling
