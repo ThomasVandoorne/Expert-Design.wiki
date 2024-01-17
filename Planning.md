@@ -57,17 +57,57 @@ Start modelling
 Make assets for posters, pictures...
 ### Tuesday - 16 Januari
 
+Work on the outside of the 3D world: look at the cage for the footballers, new house (outlines, some details, roof)
+
 ### Wednesday - 17 Januari
 
-### Thursday - 18 Januari
+Rijles
+
+Coaching moment with Klaus
+
+Fix planning for the project
+
+Continue modelling the outside (add everything on the house itself)
+
+Rewrite the script for the first part of the video.
+
+### Thursday - 18 Januari 
+
+Rijles
+
+3D world: start modelling the street around the main building
+
+2D animation: get a good feel of how it should look, try to finish up one animition
 
 ### Friday - 19 Januari
 
+Rijles + examen
+
+Restaurant voor verjaardag Stan
+
+Weekly document
+
+Work on the 3D world (streets)
+
 ### Saturday - 20 Januari
+
+Work on the Voice-over + Sound / Music
+
+Work on the 2D animation (should have a clear example on how scenes switch between eachother)
+
+Finish up the 3D world: the shapes should be ready, things like texture and lightning could be added later in the process
+
+Update planning
 
 ### Sunday - 21 Januari
 
+Work on the 2D animation: should be close to ready
 
+Texture and lightning on blender
+
+Update blog thorough
+
+Ask for feedback to different students, others => process the feedback and think about how to implement it.
 
 # Week 3 
 Continue modelling
