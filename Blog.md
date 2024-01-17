@@ -190,3 +190,7 @@ Possible outcome:
 - But like a good dribbler we should find the space between our obstacles
 - We will achieve our goals, but we can't forget those on the pitch.
 
+Some interesting info about our target audience:
+- Children would interfere with her **passions**
+
+
