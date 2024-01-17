@@ -12,3 +12,9 @@ I presented my current idea:
 - Don't talk to pessimistic about those everyday struggles
 - Make an animatic to showcase if it's clear enough
 - Brazil and football not to top of mind?
+
+## Coaching moment 17 Januari
+- 2D part needs to convey the message even more, make sure the target audience feels aknowdlegded
+- Make sure you get to those 40 hours a week, even with the driving test
+- Planning needs to be a lot better
+- Voice over? Fiver?
