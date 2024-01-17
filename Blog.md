@@ -192,9 +192,14 @@ Possible outcome:
 
 Some interesting info about our target audience:
 - Children would interfere with her **passions**
+
 https://www.bbc.com/worklife/article/20230208-the-adults-celebrating-child-free-lives
+
+
+
 - “Childlessness is a feature of all cultures, with different expectations of it at different times and places.”
 - “Just like 150 years ago…childless women in the twenty-first century are more highly educated, less religious, more committed to their careers, less traditional in gender roles, and more urban than mothers.”
 - Today, “childless women earn more money than mothers at almost all income levels, with the exception of partnered mothers earning in the top 10 percent of women’s incomes.” They “control far more wealth than mothers do,” too.
+
 https://www.psychologytoday.com/intl/blog/living-single/202001/21-truths-about-people-who-dont-have-children
 
