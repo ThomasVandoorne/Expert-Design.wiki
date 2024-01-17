@@ -174,4 +174,19 @@ I added some small detail like the sink pipes, the calender...
 <img width="699" alt="Screenshot 2024-01-15 at 17 28 21" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/c4371957-2eae-45b0-82de-5bf8b6012443">
 
 
+# Wednesday 17th
+
+## Iterate on the script
+
+My script needed more work, here are some things that should be acknowledged
+- Brazil land of football
+- Happens a lot in life, still should be able to enjoy your passion (make the time)
+- Football in their blood.
+
+Possible outcome:
+- As Brazilians, football runs through everyones blood
+- It's important to keep that flowing
+- Sometimes we get overwhelmed by how fast life can go
+- But like a good dribbler we should find the space between our obstacles
+- We will achieve our goals, but we can't forget those on the pitch.
 
