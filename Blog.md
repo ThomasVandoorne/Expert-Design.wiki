@@ -211,3 +211,9 @@ Possible outcome:
 - But like a good dribbler we should find the space between our obstacles
 - We will achieve our goals, but we can't forget those on the pitch.
 - With OMO we make sure you can enjoy your passion whenever you have time.
+
+# Januari 18th
+
+## 3D render process
+<img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/9d804fe3-0727-4125-be9b-a86c61066353">
+
