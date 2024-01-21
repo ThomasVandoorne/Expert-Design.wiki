@@ -278,13 +278,8 @@ I talked to a friend to look at how my script sounded and ended recording the vo
 - the passion of the game runs through generations
 - But sometimes life catches up to us
 - and we forget what really matters.
-
-- here's Brazils answer : "Dribble through the daily"
-- When obstacles get in our way, we find a way to play with them.
-- (When obstacles get in our way, we find the moment to keep going forward.)
-
-- Dirt doesn't stop us, OMO makes sure we"re ready to get back in the game
-- (Dirt doesn't stop us, with OMO we"re ready to get back in the game)
-
+- Brazils answer? "Dribble through the daily"
+- Obstacles don't stop up from playing on.
+- We embrace the dirt, because OMO makes sure we"re always ready to get back in the game
 - Football is everywhere all of the time... So Play On
 
