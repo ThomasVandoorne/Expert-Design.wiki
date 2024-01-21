@@ -277,9 +277,11 @@ I talked to a friend to look at how my script sounded and ended recording the vo
 - In Brazil, we grow up with football
 - the passion of the game runs through generations
 - But sometimes life catches up to us
-- and we forget what really matters to us.
+- and we forget what really matters.
 
 - here's Brazils answer : "Dribble through the daily"
 - we find joy by looking for the gaps between our obstacles
 
-- 
+- Dirt doesn't stop us, OMO makes sure we"re ready to get back in the game
+
+- Football is everywhere all of the time... So Play On
