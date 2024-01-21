@@ -20,11 +20,12 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/af73dc7c-af07-
 
 # 3D scene
 ![progress](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/cb24cd56-0e8d-4a50-aeab-b66eaa511f20)
+<img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/6107b879-3973-4f60-81de-7a9de320e410">
 ![progressWithTexture](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/5f43124c-246c-4752-b092-e417b6cf1211)
 ![processWithTexture2](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/caef86ef-e291-4d33-8e13-5cca4c5f2f9a)
 ![processWithTexture3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e5707d65-03ea-48b1-9edd-9260f608d139)
-![processWithTexture4](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/cd314441-1f22-4642-807a-2c57e32688e7)
-<img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/6107b879-3973-4f60-81de-7a9de320e410">
 <img width="1302" alt="Screenshot 2024-01-20 at 18 30 55" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/0380f6ab-8e98-472f-920b-55ea986348ef">
+![processWithTexture4](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/cd314441-1f22-4642-807a-2c57e32688e7)
+
 
 
