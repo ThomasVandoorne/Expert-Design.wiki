@@ -217,3 +217,8 @@ Possible outcome:
 ## 3D render process
 <img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/9d804fe3-0727-4125-be9b-a86c61066353">
 
+# Januari 21st
+
+## Working on 2D animation
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/45a93852-7f5e-475b-a34d-06da4252f5f5
+
