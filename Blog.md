@@ -280,8 +280,11 @@ I talked to a friend to look at how my script sounded and ended recording the vo
 - and we forget what really matters.
 
 - here's Brazils answer : "Dribble through the daily"
-- we find joy by looking for the gaps between our obstacles
+- When obstacles get in our way, we find a way to play with them.
+- (When obstacles get in our way, we find the moment to keep going forward.)
 
 - Dirt doesn't stop us, OMO makes sure we"re ready to get back in the game
+- (Dirt doesn't stop us, with OMO we"re ready to get back in the game)
 
 - Football is everywhere all of the time... So Play On
+
