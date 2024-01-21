@@ -175,6 +175,12 @@ I added some small detail like the sink pipes, the calender...
 
 # Tuesday 16th
 
+## Starting the outside of my 3D scene
+For this it was important to show off a Brazilian scenery, I looked at a lot of reference. 
+I made some sketches and turned the basic shapes into the building around my room.
+<img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/544b8508-87b5-4fc6-824d-e24b755b529c">
+
+![Screenshot 2024-01-21 at 18 18 38](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/c7d968a7-8b5d-455b-b6ba-34782c327454)
 
 # Wednesday 17th
 
