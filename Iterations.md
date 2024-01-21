@@ -18,3 +18,10 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/af73dc7c-af07-
 
 ![Beach football - 3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/5df45220-79a3-40fd-929b-4fc5e81aedfe)
 
+# 3D scene
+![progress](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/cb24cd56-0e8d-4a50-aeab-b66eaa511f20)
+![processWithTexture2](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/caef86ef-e291-4d33-8e13-5cca4c5f2f9a)
+![processWithTexture3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e5707d65-03ea-48b1-9edd-9260f608d139)
+![processWithTexture4](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/cd314441-1f22-4642-807a-2c57e32688e7)
+![progressWithTexture](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/5f43124c-246c-4752-b092-e417b6cf1211)
+
