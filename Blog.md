@@ -18,7 +18,7 @@ With that in mind I started thinking about a possible campaign and I ended up wi
 ![Slide 5](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/201ceff5-45b5-437e-979e-e0debad43ef8)
 
 
-# Januari 9th
+# Tuesday 9th
 ## Brazil: The Country of Football OLR02-I-1
 Today I started off with taking a deep dive inside the Brazilian football culture. 
 I did this by watching an interesting series on Youtube: "Brazil: The Country of Football" by the channel Goal.
@@ -59,7 +59,7 @@ With the new insides I had I made a overview of elements linked to Brazilian foo
 source: https://www.trafalgar.com/real-word/football-brazilian-culture/
 https://www.celebritycruises.com/blog/what-is-brazil-known-for
 
-# Januari 10th
+# Wednesday 10th
 
 ## Coaching moment
 see feedback
@@ -79,7 +79,7 @@ When the ball falls down, the vibe is down
 
 Creating something new, in altinha is nice to create new moves, try new things, that what makes it exciting.
 
-# Januari 11th
+# Thursday 11th
 
 ## Finalizing concept
 I looked into the feedback of my coaching moment and tried to integrate it into the story.
@@ -90,7 +90,7 @@ To look if the story would work, I made a animatic on my iPad.
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/3b4ec1c2-a698-48ec-b27d-a15ee0244f19
 
-# Januari 12th
+# Friday 12th
 
 ## Looking for innovation: new programs, interactions... OLR03-I-1
 
@@ -121,7 +121,7 @@ I made a quick low-fid comp of how the room could look.
 
 ![Screenshot 2024-01-12 at 16 31 37](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/b84a6db3-94af-49e2-b8ea-487f8ed626ee)
 
-# Januari 13th
+# Saturday 13th
 
 Today I didn't have that much time to work on my passion project, I decided to work on some small things that could use more detail.
 
@@ -129,7 +129,7 @@ Today I didn't have that much time to work on my passion project, I decided to w
 
 For the sketch of the laundry room I thought about how I could elevate it more to give it the look I was looking for.
 
-# January 14th
+# Sunday 14th
 
 ## Updating the planning
 
@@ -157,7 +157,7 @@ After finishing my sketch for everything which should be in that room, I looked 
 ## First 3D experiments (washing machine)
 <img width="264" alt="Screenshot 2024-01-14 at 22 01 49" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/891384ba-0d1c-4cbb-91d0-b285f7aa9934">
 
-# Januari 15th
+# Monday 15th
 
 ## Working on 3D models
 
@@ -172,6 +172,8 @@ I made the following items:
 
 I added some small detail like the sink pipes, the calender...
 <img width="699" alt="Screenshot 2024-01-15 at 17 28 21" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/c4371957-2eae-45b0-82de-5bf8b6012443">
+
+# Tuesday 16th
 
 
 # Wednesday 17th
@@ -212,12 +214,16 @@ Possible outcome:
 - We will achieve our goals, but we can't forget those on the pitch.
 - With OMO we make sure you can enjoy your passion whenever you have time.
 
-# Januari 18th
+# Thursday 18th
 
 ## 3D render process
 <img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/9d804fe3-0727-4125-be9b-a86c61066353">
 
-# Januari 21st
+# Friday 19th
+
+# Saturday 20th
+
+# Sunday 21st
 
 ## Working on 2D animation
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/45a93852-7f5e-475b-a34d-06da4252f5f5
