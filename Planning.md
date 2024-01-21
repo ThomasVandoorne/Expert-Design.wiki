@@ -61,7 +61,7 @@ Start modelling
 
 Work on the outside of the 3D world: look at the cage for the footballers, new house (outlines, some details, roof)
 
-### Wednesday - 17 Januari
+### Wednesday - 17 Januari ✅
 
 Rijles
 
@@ -73,7 +73,7 @@ Continue modelling the outside (add everything on the house itself)
 
 Rewrite the script for the first part of the video.
 
-### Thursday - 18 Januari 
+### Thursday - 18 Januari ✅
 
 Rijles
 
@@ -81,7 +81,7 @@ Rijles
 
 2D animation: get a good feel of how it should look, try to finish up one animition
 
-### Friday - 19 Januari
+### Friday - 19 Januari. ✅
 
 Rijles + examen
 
@@ -91,7 +91,7 @@ Weekly document
 
 Work on the 3D world (streets)
 
-### Saturday - 20 Januari
+### Saturday - 20 Januari  ✅
 
 Work on the Voice-over + Sound / Music
 
