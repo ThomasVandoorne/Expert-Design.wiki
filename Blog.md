@@ -23,6 +23,7 @@ With that in mind I started thinking about a possible campaign and I ended up wi
 Today I started off with taking a deep dive inside the Brazilian football culture. 
 I did this by watching an interesting series on Youtube: "Brazil: The Country of Football" by the channel Goal.
 
+
 ### Episode 1: Improvisation
 ![image](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/7f26d04f-f636-459f-94a6-faa8221c539f)
 This episode focussed on the creativity of the Brazilian people on the pitch, which has declined over the last years due it becoming too mechanised. They talk about how football is 1% tactics, but 99% improvisation. Being creative while footballing is why people link it with magic. 
@@ -253,6 +254,8 @@ Today I had my exam for my driving licence together with a dinner for the birthd
 Today I finished the 3D part of the project. I had to change up a few things like the textures and lighting. I added the last elements I needed: a door at the cage, the windows at the balcony and some small details like a garbage bin and some grass on the fields.
 
 <img width="541" alt="Screenshot 2024-01-21 at 18 05 45" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f4450acc-d70f-4bc5-b236-d3b00fbc126e">
+
+<img width="546" alt="Screenshot 2024-01-21 at 18 25 03" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/0aeba944-840a-4939-8273-381f7944257c">
 
 
 # Sunday 21st
