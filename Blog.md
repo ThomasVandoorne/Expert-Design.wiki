@@ -258,5 +258,14 @@ Today I finished the 3D part of the project. I had to change up a few things lik
 # Sunday 21st
 
 ## Working on 2D animation
+
+Today was a matter of looking at some more inspiration and turning a first scene into reality while ensuring it will match with the 3D scenes. 
+
+I took these 2D images as inspo on how I could use my style without only using black, white and yellow.
+<img width="947" alt="Screenshot 2024-01-21 at 18 21 11" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/7010f21c-e9e1-42d0-8d84-4b19c70c5e00">
+
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/45a93852-7f5e-475b-a34d-06da4252f5f5
 
+## Talking to a friend who has theatre experience
+
+I talked to a friend to look at how my script sounded and ended recording the voice lines for the video.
