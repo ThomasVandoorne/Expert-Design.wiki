@@ -18,3 +18,6 @@ I presented my current idea:
 - Make sure you get to those 40 hours a week, even with the driving test
 - Planning needs to be a lot better
 - Voice over? Fiver?
+
+## Feedback with voice actor
+- use photo's of people who resemble Brazilian people
