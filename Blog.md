@@ -231,7 +231,7 @@ https://www.youtube.com/watch?v=TXuYNcp1erc
 <img width="659" alt="Screenshot 2024-01-21 at 17 59 42" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/6a4ef1bb-0467-482d-99d5-d029c2acf43b">
 
 I used a picture from Unsplash to use for the UV-wrapping, which was the first time trying it out.
-![Uploading plant-texture.png…]()
+<img width="465" alt="plant-texture" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/acd0de41-2c68-4325-a2c2-fb60bbbe6dd3">
 
 
 # Friday 19th
