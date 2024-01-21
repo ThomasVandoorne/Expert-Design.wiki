@@ -219,6 +219,21 @@ Possible outcome:
 ## 3D render process
 <img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/9d804fe3-0727-4125-be9b-a86c61066353">
 
+### 3D plant
+While taking more inspiration from Brazilian streets I saw a lot of flowers and plants next to the doors of Brazilian people. I knew this wasn't that easy to do, so I looked at a few tutorials on how I could make one.
+
+https://www.youtube.com/watch?v=lQJUYVs3Aek&t=3s
+https://www.youtube.com/shorts/eceH6tDJN7I
+https://www.youtube.com/watch?v=TXuYNcp1erc
+
+<img width="709" alt="Screenshot 2024-01-21 at 17 55 22" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e854ec2d-9825-4417-87ab-c9badd70a8dd">
+
+<img width="659" alt="Screenshot 2024-01-21 at 17 59 42" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/6a4ef1bb-0467-482d-99d5-d029c2acf43b">
+
+I used a picture from Unsplash to use for the UV-wrapping, which was the first time trying it out.
+![Uploading plant-texture.png…]()
+
+
 # Friday 19th
 
 ## Filling in the document for weekly process
