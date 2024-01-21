@@ -9,6 +9,8 @@ Here you will find all the iterations of my passion project.
 ![IMG_166EE768A2C6-1](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/87e24b7b-cc43-4ef5-a6cc-3478de80231d)
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/af73dc7c-af07-47c6-8f1e-30f1d58bd848
+![IMG_0104](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/915f68c8-c35b-47bf-98c6-9f8d1626cd7c)
+
 
 # Iterations on Calender OLR05-I-1, OLR10-I-1
 
