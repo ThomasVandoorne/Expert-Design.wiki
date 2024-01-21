@@ -246,6 +246,9 @@ Today I had my exam for my driving licence together with a dinner for the birthd
 
 Today I finished the 3D part of the project. I had to change up a few things like the textures and lighting. I added the last elements I needed: a door at the cage, the windows at the balcony and some small details like a garbage bin and some grass on the fields.
 
+<img width="541" alt="Screenshot 2024-01-21 at 18 05 45" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f4450acc-d70f-4bc5-b236-d3b00fbc126e">
+
+
 # Sunday 21st
 
 ## Working on 2D animation
