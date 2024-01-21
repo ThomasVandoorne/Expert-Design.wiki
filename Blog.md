@@ -272,3 +272,14 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/45a93852-7f5e-
 ## Talking to a friend who has theatre experience
 
 I talked to a friend to look at how my script sounded and ended recording the voice lines for the video.
+
+### New script
+- In Brazil, we grow up with football
+- the passion of the game runs through generations
+- But sometimes life catches up to us
+- and we forget what really matters to us.
+
+- here's Brazils answer : "Dribble through the daily"
+- we find joy by looking for the gaps between our obstacles
+
+- 
