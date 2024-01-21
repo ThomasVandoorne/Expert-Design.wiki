@@ -221,7 +221,15 @@ Possible outcome:
 
 # Friday 19th
 
+## Filling in the document for weekly process
+
+Today I had my exam for my driving licence together with a dinner for the birthday of my brother in law, I didn't have much time on my hands but I made sure I filled in the document.
+
 # Saturday 20th
+
+## Deadline of the 3D part
+
+Today I finished the 3D part of the project. I had to change up a few things like the textures and lighting. I added the last elements I needed: a door at the cage, the windows at the balcony and some small details like a garbage bin and some grass on the fields.
 
 # Sunday 21st
 
