@@ -283,3 +283,10 @@ I talked to a friend to look at how my script sounded and ended recording the vo
 - We embrace the dirt, because OMO makes sure we"re always ready to get back in the game
 - Football is everywhere all of the time... So Play On
 
+
+# Monday 22th
+
+
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a6e6eabd-002f-4d32-bfa5-5d74142b8592
+
+
