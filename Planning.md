@@ -101,15 +101,13 @@ Finish up the 3D world: the shapes should be ready, things like texture and ligh
 
 Update planning
 
-### Sunday - 21 Januari
+### Sunday - 21 Januari  ✅
 
-Work on the 2D animation: should be close to ready
-
-Texture and lightning on blender
+Work on the 2D animation
 
 Update blog thorough
 
-Ask for feedback to different students, others => process the feedback and think about how to implement it.
+Sit together for Voice over, ask feedback on script
 
 <img width="783" alt="Screenshot 2024-01-17 at 14 54 04" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/93d67058-3484-40c2-9aaf-cdf250836ab7">
 <img width="785" alt="Screenshot 2024-01-17 at 14 54 16" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/46e33c4a-da89-46a2-b851-4411bb8d0353">
@@ -117,9 +115,10 @@ Ask for feedback to different students, others => process the feedback and think
 
 
 # Week 3 
-Continue modelling
 
-Start animating
+### Monday - 22 Januari  ✅
+
+Continue working on 2D animation, use of Procreate dreams
 
 # Week 4
 Finish project
