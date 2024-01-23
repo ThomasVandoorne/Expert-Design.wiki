@@ -298,3 +298,13 @@ To this:
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a6e6eabd-002f-4d32-bfa5-5d74142b8592
 
 
+# Tuesday 23th
+
+## Animation process
+
+Today I still worked on my animation, I started using the 3D without moving the camera because I don't think it's gonna work anymore.
+
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f0705187-5120-4275-9df3-ebcad0692c43
+
+
+
