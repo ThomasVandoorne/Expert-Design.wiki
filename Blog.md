@@ -286,7 +286,15 @@ I talked to a friend to look at how my script sounded and ended recording the vo
 
 # Monday 22th
 
+## 2D Animation
 
+Today I focussed the whole day on the 2D animation.
+I chose to invest in Procreate Dreams to make the animation more interesting.
+
+From this:
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/b71d8858-0e8a-4847-a9dc-1952fcc90eee
+
+To this:
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a6e6eabd-002f-4d32-bfa5-5d74142b8592
 
 
