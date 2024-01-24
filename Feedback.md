@@ -21,3 +21,5 @@ I presented my current idea:
 
 ## Feedback with voice actor
 - use photo's of people who resemble Brazilian people
+
+Eerste 2 minuten briefing en mezelf voorstellen
