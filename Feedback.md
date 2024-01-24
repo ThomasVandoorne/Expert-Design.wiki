@@ -22,4 +22,11 @@ I presented my current idea:
 ## Feedback with voice actor
 - use photo's of people who resemble Brazilian people
 
-Eerste 2 minuten briefing en mezelf voorstellen
+
+
+## Coaching moment 24 Januari
+- animation style is good
+- change up the pictures to make it coherent, don't use those white woman
+- try the animation on 3D with mac mini
+- First 2 minutes should be introduction of myself and the briefing
+- choose between "process first" or "result first"
