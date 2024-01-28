@@ -321,7 +321,19 @@ Today was a rest day, I looked at my computer every other hour to look if I coul
 
 # Friday 26th
 
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a503237e-d8d4-4cc3-b542-a729e0cdb634
+
+
 # Saturday 27th
 
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/223a596c-8832-4825-9fa4-361ec2dcb0f3
+
+
 # Sunday 28th
+
+https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e8120923-67fd-41ff-b904-e068a4016e73
+
+
+Today was the day I finished up my animation. I had to do a few small segments. I also looked at the timing of everything
+
 
