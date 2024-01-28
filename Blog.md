@@ -308,7 +308,16 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f0705187-5120-
 
 # Wednesday 24th
 
+## Coaching moment
+
+Today I had my coaching moment with Klaus, I presented my work and talked about what I still need to work on.
+He gave me tips on how I could work on my presentation, this was something I would work on this weekend.
+
+I explained how my 3D render had some problems, we looked at a solution on how we could fix it with another computer for example. It didn't work out, I decided to render a few images so I could tell the story without having a smooth animation. Today I switched up some things like the lighting and I started rendering.
+
 # Thursday 25th
+
+Today was a rest day, I looked at my computer every other hour to look if I could start to render a new frame.
 
 # Friday 26th
 
