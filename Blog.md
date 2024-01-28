@@ -306,5 +306,13 @@ Today I still worked on my animation, I started using the 3D without moving the 
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f0705187-5120-4275-9df3-ebcad0692c43
 
+# Wednesday 24th
 
+# Thursday 25th
+
+# Friday 26th
+
+# Saturday 27th
+
+# Sunday 28th
 
