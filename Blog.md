@@ -337,3 +337,27 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e8120923-67fd-
 Today was the day I finished up my animation. I had to do a few small segments. I also looked at the timing of everything
 
 
+# Monday 29th
+
+## Flow presentation
+I started off today by looking at how I could present my work. 
+Klaus gave me a few interesting insights already:
+- Start off by introducing yourself and your briefing
+- than show off your work and tell your process (or vice versa)
+
+
+The Flow I came up with was the following:
+- Introduction
+- Small about me
+- Question
+- Explain "Dirt is Good" and "Play On"
+- The briefing
+- What I've done with it
+- Result
+- Brazil: why I chose it and how I used its culture
+- Research
+- Storyboards
+- Technical Stack
+- Sketches
+- Iterations
+- Wrap up
