@@ -38,4 +38,7 @@ I presented my current idea:
 - Duidelijk zeggen dat het om het eindresultaat gaat
 - Regio en gebied, best hetzelfde gebruiken
 - zeggen dat het om een campagne video gaat
+- audio: voiceovers uitgeschreven + feedback: knippen, verwerken...
+- storyboards
+
 
