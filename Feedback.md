@@ -31,3 +31,9 @@ I presented my current idea:
 - First 2 minutes should be introduction of myself and the briefing
 - choose between "process first" or "result first"
 - passion + "of the game"
+
+
+
+- Eerst D&AD aankaarten
+- Duidelijk zeggen dat het om het eindresultaat gaat
+- Regio en gebied, best hetzelfde gebruiken
