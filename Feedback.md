@@ -40,5 +40,6 @@ I presented my current idea:
 - zeggen dat het om een campagne video gaat
 - audio: voiceovers uitgeschreven + feedback: knippen, verwerken...
 - storyboards
+- schetsen van 3D
 
 
