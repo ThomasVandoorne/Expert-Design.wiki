@@ -41,5 +41,4 @@ I presented my current idea:
 - audio: voiceovers uitgeschreven + feedback: knippen, verwerken...
 - storyboards
 - schetsen van 3D
-
-
+- filmpje om te eindigen
