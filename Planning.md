@@ -117,12 +117,33 @@ Sit together for Voice over, ask feedback on script
 # Week 3 
 
 ### Monday - 22 Januari  ✅
+Peer 2 Peer: Tweede jaars
+
+Voice over
+
+Continue working on 2D animation, use of Procreate dreams
+
+Get to know procreate dreams
 
 ### Tuesday - 23 Januari ✅
 
+Work further with proreate
+
+Try getting everything right that comes before the 3D part
+
 ### Wednesday - 24 Januari ✅
 
+Coaching moment w/ Study coach
+
+Think about how I could fix the 3D part, considering the full render won't be possible
+
+Start rendering the 3D images from the right angles
+
 ### Thursday - 25 Januari ✅
+
+Rest day 
+
+Look from time to time to change the camera view so I can render all images
 
 ### Friday - 26 Januari ✅
 
@@ -130,11 +151,11 @@ Sit together for Voice over, ask feedback on script
 
 ### Sunday - 28 Januari ✅
 
-Continue working on 2D animation, use of Procreate dreams
 <img width="892" alt="Screenshot 2024-01-31 at 16 27 41" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/32218bee-fe67-4c34-a602-9f835b3aded7">
 <img width="897" alt="Screenshot 2024-01-31 at 16 28 02" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/50758b87-386d-45b1-9c49-cbaf512efeff">
 
 # Week 4
 Finish project
+
 
 Presentation
