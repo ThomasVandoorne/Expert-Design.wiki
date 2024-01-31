@@ -33,6 +33,7 @@ I presented my current idea:
 - passion + "of the game"
 
 
+## Test presentatie 30 Januari
 
 - Eerst D&AD aankaarten
 - Duidelijk zeggen dat het om het eindresultaat gaat
