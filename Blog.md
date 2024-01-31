@@ -185,7 +185,7 @@ I made some sketches and turned the basic shapes into the building around my roo
 
 # Wednesday 17th
 
-## Iterate on the script
+## Iterate on the script OLR05-I-1
 
 My script needed more work, here are some things that should be acknowledged
 - Brazil land of football
@@ -260,20 +260,20 @@ Today I finished the 3D part of the project. I had to change up a few things lik
 
 # Sunday 21st
 
-## Working on 2D animation
+## Working on 2D animation OLR07-I-1 OLR05-I-2
 
 Today was a matter of looking at some more inspiration and turning a first scene into reality while ensuring it will match with the 3D scenes. 
 
-I took these 2D images as inspo on how I could use my style without only using black, white and yellow.
+I took these 2D images as inspo on how I could use my style without only using black, white and yellow. I wanted to still use a grungy style to complement the street football culture with yellow accents to go with the Brazilian theme. I liked these images, because it showed that this style didn't only work for black and white images.
 <img width="947" alt="Screenshot 2024-01-21 at 18 21 11" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/7010f21c-e9e1-42d0-8d84-4b19c70c5e00">
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/45a93852-7f5e-475b-a34d-06da4252f5f5
 
-## Talking to a friend who has theatre experience
+## Talking to a friend who has theatre experience OLR06-I-3
 
 I talked to a friend to look at how my script sounded and ended recording the voice lines for the video.
 
-### New script
+### New script 
 - In Brazil, we grow up with football
 - the passion of the game runs through generations
 - But sometimes life catches up to us
@@ -286,7 +286,7 @@ I talked to a friend to look at how my script sounded and ended recording the vo
 
 # Monday 22th
 
-## 2D Animation
+## 2D Animation OLR07-I-2 OLR03-I-1
 
 Today I focussed the whole day on the 2D animation.
 I chose to invest in Procreate Dreams to make the animation more interesting.
@@ -300,7 +300,7 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a6e6eabd-002f-
 
 # Tuesday 23th
 
-## Animation process
+## Animation process OLR03-I-3
 
 Today I still worked on my animation, I started using the 3D without moving the camera because I don't think it's gonna work anymore.
 
@@ -308,7 +308,7 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/f0705187-5120-
 
 # Wednesday 24th
 
-## Coaching moment
+## Coaching moment OLR06-I-3
 
 Today I had my coaching moment with Klaus, I presented my work and talked about what I still need to work on.
 He gave me tips on how I could work on my presentation, this was something I would work on this weekend.
@@ -319,7 +319,7 @@ I explained how my 3D render had some problems, we looked at a solution on how w
 
 Today was a rest day, I looked at my computer every other hour to look if I could start to render a new frame.
 
-# Friday 26th
+# Friday 26th OLR06-I-3 OLR10-I-1
 
 https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a503237e-d8d4-4cc3-b542-a729e0cdb634
 
@@ -349,7 +349,7 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/e8120923-67fd-
 Today was the day I finished up my animation. I had to do a few small segments. I also looked at the timing of everything
 
 
-# Monday 29th
+# Monday 29th 
 
 ## Flow presentation
 I started off today by looking at how I could present my work. 
@@ -376,7 +376,7 @@ The Flow I came up with was the following:
 
 # Tuesday 30th
 
-## Test presentation
+## Test presentation OLR06-I-3
 
 Today I went to Kortrijk for my test presentation with my coach.
 The presentation was as good as done, so we decided to start doing the presentation like it was for the jury. Klaus liked the presentation. I only got to 7 minutes, but Klaus gave me a few tips, if implemented I should get to at least 12 minutes (which would suffice for the final presentation). I worked at home to implement those changes and the presentation was as good as done.
