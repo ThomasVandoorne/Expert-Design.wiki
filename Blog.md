@@ -369,4 +369,6 @@ The Flow I came up with was the following:
 Today I went to Kortrijk for my test presentation with my coach.
 The presentation was as good as done, so we decided to start doing the presentation like it was for the jury. Klaus liked the presentation. I only got to 7 minutes, but Klaus gave me a few tips, if implemented I should get to at least 12 minutes (which would suffice for the final presentation). I worked at home to implement those changes and the presentation was as good as done.
 
+Feedback can be found [here](https://github.com/ThomasVandoorne/Expert-Design/wiki/Feedback)
+
  
