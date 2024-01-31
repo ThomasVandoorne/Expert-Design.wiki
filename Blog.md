@@ -325,11 +325,15 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/a503237e-d8d4-
 
 One part didn't feel right yet, that was the part where I talk about overcoming obstacles. Some students gave me this as feedback, I told Klaus on my coaching moment and he agreed. It's good to add diversity, but it would be better to use a convincing Brazilian image.
 
-## From:
+### From:
 ![Artboard 8](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/ad3b2e81-d461-4a0e-b13c-64c974da1018)
 
-## To:
+### To:
 ![Dribble right](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/c31c7e73-5220-4409-bfd3-4a847d6adef9)
+
+### To finally: 
+
+<img width="1920" alt="Screenshot 2024-01-26 at 13 58 31" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/380da7ce-057b-4b48-b3dc-d2ae49872a9d">
 
 
 # Saturday 27th
