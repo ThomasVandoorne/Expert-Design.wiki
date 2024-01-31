@@ -21,6 +21,13 @@ https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/af73dc7c-af07-
 ![Beach football - 3](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/5df45220-79a3-40fd-929b-4fc5e81aedfe)
 
 # 3D scene
+![Screenshot 2024-01-12 at 16 31 37](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/7cb2488c-36ad-42f8-aba6-2c67bcfc4910)
+![Screenshot 2024-01-15 at 13 59 44](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/992c1889-24ea-418c-b627-73e23fac669c)
+<img width="1920" alt="Screenshot 2024-01-20 at 20 48 48" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/8f41bb8c-3614-48cd-97dd-ab062d8e085d">
+
+
+<img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/45f1f523-711e-45a9-bdea-8297b707917b">
+
 ![progress](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/cb24cd56-0e8d-4a50-aeab-b66eaa511f20)
 <img width="958" alt="Screenshot 2024-01-18 at 14 52 54" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/6107b879-3973-4f60-81de-7a9de320e410">
 ![progressWithTexture](https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/5f43124c-246c-4752-b092-e417b6cf1211)
