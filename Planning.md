@@ -147,7 +147,11 @@ Look from time to time to change the camera view so I can render all images
 
 ### Friday - 26 Januari ✅
 
+Start animating the 3D part
+
 ### Saturday - 27 Januari ✅
+
+
 
 ### Sunday - 28 Januari ✅
 
