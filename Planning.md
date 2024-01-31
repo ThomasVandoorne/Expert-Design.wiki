@@ -159,7 +159,5 @@ Start animating the 3D part
 <img width="897" alt="Screenshot 2024-01-31 at 16 28 02" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/50758b87-386d-45b1-9c49-cbaf512efeff">
 
 # Week 4
-Finish project
 
-
-Presentation
+The fourth week is all about making a presentation, iterating on it based on the test presentation and making sure I checked off all my delviverables. ✅
