@@ -151,9 +151,11 @@ Start animating the 3D part
 
 ### Saturday - 27 Januari ✅
 
-
+Making sure every part is as good as finished, change where needed
 
 ### Sunday - 28 Januari ✅
+
+Finish the video, make sure everything is done by tweaking where needed.
 
 <img width="892" alt="Screenshot 2024-01-31 at 16 27 41" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/32218bee-fe67-4c34-a602-9f835b3aded7">
 <img width="897" alt="Screenshot 2024-01-31 at 16 28 02" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/50758b87-386d-45b1-9c49-cbaf512efeff">
