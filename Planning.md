@@ -118,6 +118,18 @@ Sit together for Voice over, ask feedback on script
 
 ### Monday - 22 Januari  ✅
 
+### Tuesday - 23 Januari ✅
+
+### Wednesday - 24 Januari ✅
+
+### Thursday - 25 Januari ✅
+
+### Friday - 26 Januari ✅
+
+### Saturday - 27 Januari ✅
+
+### Sunday - 28 Januari ✅
+
 Continue working on 2D animation, use of Procreate dreams
 <img width="892" alt="Screenshot 2024-01-31 at 16 27 41" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/32218bee-fe67-4c34-a602-9f835b3aded7">
 <img width="897" alt="Screenshot 2024-01-31 at 16 28 02" src="https://github.com/ThomasVandoorne/Expert-Design/assets/115547823/50758b87-386d-45b1-9c49-cbaf512efeff">
